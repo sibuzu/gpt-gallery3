@@ -1,0 +1,66 @@
+{
+  "source": "https://chatgpt.com/share/6b18c08d-68e8-83ee-8587-96fe16377457",
+  "shareId": "6b18c08d-68e8-83ee-8587-96fe16377457",
+  "title": "Draw Swimsuit Design",
+  "category": "深V",
+  "basename": "深V",
+  "sourceJsonSHA256": "0102b7434aeacb096a991b443772f94fb549940fc7d25b3cd1f6bf535735266d",
+  "sourceFetchedAt": "2026-12-09T02:45:17.731033+00:00",
+  "taskId": "t_c8d4d45ea5b742448b34",
+  "selection": "all generated images; check from the end and stop at the first existing gallery3 image",
+  "sourceImageReferenceCount": 2,
+  "sourceImageCount": 2,
+  "checkedIndices": [
+    2,
+    1
+  ],
+  "duplicateCheckScope": "gallery3 only",
+  "imported": 2,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000855c82119b9664dbe53530ef",
+      "messageId": "3e160839-5ec9-48b7-9b42-9fead2adfb97",
+      "promptMessageId": "4e7cdbea-a26b-4e59-8c38-de9476d6ed98",
+      "prompt": "@draw v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b18c08d-68e8-83ee-8587-96fe16377457/file/file_00000000855c82119b9664dbe53530ef",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_000000006e348211a3b363f0c5384e62"
+      ],
+      "bytes": 2258703,
+      "sha256": "c8ba8f40a421097c473b3499645146fbb065e1770369125a94f62a1cb2f3dd65",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-09T02:45:21.283153+00:00",
+      "status": "imported",
+      "image": "images/深V/深V-04.png",
+      "addedAt": "2026-12-09T02:45:21.283195+00:00",
+      "addedOrder": 4,
+      "promptFile": "images/深V/深V-04.md"
+    },
+    {
+      "index": 2,
+      "fileId": "file_00000000f5b08211933989ff4bcfdc5a",
+      "messageId": "3948af07-6a84-4e53-9d62-0a6de452ae2e",
+      "promptMessageId": "606f2886-1dc2-420f-9135-744dabac700d",
+      "prompt": "@draw deep v-neck one-piece swimsuit",
+      "source": "https://chatgpt.com/backend-anon/share/6b18c08d-68e8-83ee-8587-96fe16377457/file/file_00000000f5b08211933989ff4bcfdc5a",
+      "declaredWidth": 1671,
+      "declaredHeight": 941,
+      "bytes": 2187968,
+      "sha256": "7df5b47a45fe82144119f33f8109f4e0f82838186bffb1efd5f50ea1f7e2cc33",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-09T02:45:20.550032+00:00",
+      "status": "imported",
+      "image": "images/深V/深V-05.png",
+      "addedAt": "2026-12-09T02:45:21.283203+00:00",
+      "addedOrder": 5,
+      "promptFile": "images/深V/深V-05.md"
+    }
+  ]
+}
