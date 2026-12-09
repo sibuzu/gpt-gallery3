@@ -1,0 +1,31 @@
+{
+  "sourceRepository": "gpt-gallery1",
+  "destinationRepository": "gpt-gallery3",
+  "transferredAt": "2026-12-09T02:33:30.129500+00:00",
+  "images": [
+    {
+      "from": "images/Dress3/深V換裝4-01.png",
+      "to": "images/深V/深V-01.png",
+      "sha256": "84cc8cf67a1ed7a0ca075571e800a0931ebc0665dc3cf057e62b606c726678e0",
+      "addedAt": "2026-12-09T02:23:51.583025+00:00",
+      "addedOrder": 1,
+      "promptSha256": "52a3da6560f843dcbe9171641d3e5b1f1bc6f5e3ce48f064eec37075cc15c144"
+    },
+    {
+      "from": "images/Dress3/深V換裝4-02.png",
+      "to": "images/深V/深V-02.png",
+      "sha256": "ca7581894f1a3c58e36094624a3c94e266df690005137573885e4062d583be1e",
+      "addedAt": "2026-12-09T02:23:51.583031+00:00",
+      "addedOrder": 2,
+      "promptSha256": "ed6204945173972021c7bbd185cb96bb7c62862106d40909ecaeabf6943111bf"
+    },
+    {
+      "from": "images/Dress3/深V換裝4-03.png",
+      "to": "images/深V/深V-03.png",
+      "sha256": "9430c807b066fb82144c85872858b0dae37186c4415b081fa043db61a555cafb",
+      "addedAt": "2026-12-09T02:27:18.310939+00:00",
+      "addedOrder": 3,
+      "promptSha256": "d73763d7cb0d0eccf9be03fcb1e7773aab129927b64d6d1f53daf3dbeb087610"
+    }
+  ]
+}

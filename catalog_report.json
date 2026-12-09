@@ -1,5 +1,5 @@
 {
-  "total_categorized": 509,
+  "total_categorized": 512,
   "category_counts": {
     "現代": 54,
     "雲紗": 45,
@@ -10,7 +10,8 @@
     "公仔": 35,
     "手繪": 44,
     "日常": 45,
+    "深V": 3,
     "風姿": 66
   },
-  "with_descriptions": 397
+  "with_descriptions": 400
 }
