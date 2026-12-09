@@ -4472,6 +4472,43 @@ window.__GALLERY_IMAGES__ = [
     "description": "@draw deep v-neck one-piece swimsuit crafted from polished black obsidian and luminous white mist."
   },
   {
+    "category": "深V",
+    "src": "images/深V/深V-19.png",
+    "hasDescription": true,
+    "title": "深V-19",
+    "width": 1672,
+    "height": 941,
+    "descriptionSha": "d9b9099f7e8390a49e3befc156b742038da24741"
+  },
+  {
+    "category": "深V",
+    "src": "images/深V/深V-20.png",
+    "hasDescription": true,
+    "title": "深V-20",
+    "width": 1672,
+    "height": 941,
+    "descriptionSha": "346a93dca4bca808b7f27779e972d4e1924614cd",
+    "description": "@draw ultra-deep v-neck one-piece swimsuit crafted from ice shards seamlessly merging with flowing red flames"
+  },
+  {
+    "category": "深V",
+    "src": "images/深V/深V-21.png",
+    "hasDescription": true,
+    "title": "深V-21",
+    "width": 1672,
+    "height": 941,
+    "descriptionSha": "d65b06fd1012d1c646c53eafb68b643bb7690517"
+  },
+  {
+    "category": "深V",
+    "src": "images/深V/深V-22.png",
+    "hasDescription": true,
+    "title": "深V-22",
+    "width": 1672,
+    "height": 941,
+    "descriptionSha": "2ac4357d7c6212332868898c447ab5a73379aed8"
+  },
+  {
     "category": "風姿",
     "src": "images/風姿/風姿卓約-01.png",
     "hasDescription": false,

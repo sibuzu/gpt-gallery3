@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b18e666-8ab4-83e8-95b8-1a835d4b9a0d",
+  "shareId": "6b18e666-8ab4-83e8-95b8-1a835d4b9a0d",
+  "title": "描繪深V連身泳裝",
+  "category": "深V",
+  "basename": "深V",
+  "sourceJsonSHA256": "a471817c4949aee3163d389123e3a32f3d2e501675e2138fc4073295b5a705b8",
+  "sourceFetchedAt": "2026-12-09T05:26:38.977376+00:00",
+  "taskId": "t_df58506473644114af7f",
+  "selection": "all generated images; check from the end and stop at the first existing gallery3 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery3 only",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000061bc82118d52a975668b9070",
+      "messageId": "fbbc72dd-38a6-4494-a1e4-b4132be822b3",
+      "promptMessageId": "fdedc939-4120-4ee3-8236-69860bbbaf65",
+      "prompt": "@draw deep v-neck one-piece swimsuit crafted from soft petal clouds bloom and twist into the air",
+      "source": "https://chatgpt.com/backend-anon/share/6b18e666-8ab4-83e8-95b8-1a835d4b9a0d/file/file_0000000061bc82118d52a975668b9070",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_0000000084848211b5c67acc918bd7f3"
+      ],
+      "bytes": 2170866,
+      "sha256": "0a1ac43c139cecfec4ce695457d8a029c341c0c243746b35ef3e93b942922926",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-09T05:26:41.941004+00:00",
+      "status": "imported",
+      "image": "images/深V/深V-22.png",
+      "addedAt": "2026-12-09T05:26:41.941029+00:00",
+      "addedOrder": 22,
+      "promptFile": "images/深V/深V-22.md"
+    }
+  ]
+}
