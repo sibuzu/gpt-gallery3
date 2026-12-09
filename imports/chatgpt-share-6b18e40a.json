@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b18e40a-4d84-83ee-b154-7a8359ef12df",
+  "shareId": "6b18e40a-4d84-83ee-b154-7a8359ef12df",
+  "title": "Draw Obsidian Swimsuit",
+  "category": "深V",
+  "basename": "深V",
+  "sourceJsonSHA256": "c82ec8f3016b2c6183c3c068049ab88659d6de61de691e955cd289cc89201948",
+  "sourceFetchedAt": "2026-12-09T05:17:28.267997+00:00",
+  "taskId": "t_39d7c203e7674a7dba6e",
+  "selection": "all generated images; check from the end and stop at the first existing gallery3 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery3 only",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_000000005c148211a201af057d167a96",
+      "messageId": "676d856f-acc0-46fb-ab02-afc9f490a9f0",
+      "promptMessageId": "a5277789-b0e3-48f4-84e0-14647ea35ee2",
+      "prompt": "@draw deep v-neck one-piece swimsuit crafted from polished black obsidian and luminous white mist.",
+      "source": "https://chatgpt.com/backend-anon/share/6b18e40a-4d84-83ee-b154-7a8359ef12df/file/file_000000005c148211a201af057d167a96",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_00000000f0ec82119908265b4ffa8e90"
+      ],
+      "bytes": 2276303,
+      "sha256": "0ed026fcae84732c241deb987674a9780206d7e730b458cfcdab8700f84948fe",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-09T05:17:30.465322+00:00",
+      "status": "imported",
+      "image": "images/深V/深V-18.png",
+      "addedAt": "2026-12-09T05:17:30.465349+00:00",
+      "addedOrder": 18,
+      "promptFile": "images/深V/深V-18.md"
+    }
+  ]
+}

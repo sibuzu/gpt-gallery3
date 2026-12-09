@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b18dfe7-857c-83e8-a628-db001900f31e",
+  "shareId": "6b18dfe7-857c-83e8-a628-db001900f31e",
+  "title": "Draw Swimsuit Design",
+  "category": "深V",
+  "basename": "深V",
+  "sourceJsonSHA256": "e9b36ab101371f36a8d60b32cdcf8b937c8c6d8e6a95fda0c104acf6d8c9f55f",
+  "sourceFetchedAt": "2026-12-09T04:59:38.667978+00:00",
+  "taskId": "t_85ed8f2d983e4017b2fc",
+  "selection": "all generated images; check from the end and stop at the first existing gallery3 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery3 only",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_0000000065a88211af5df4ae5cc003a4",
+      "messageId": "32103921-3f8a-42b5-9e7a-b04ea50b4352",
+      "promptMessageId": "8b463510-12cc-44ef-a55f-4233e8f799e3",
+      "prompt": "@draw ultra-deep v-neck one-piece swimsuit created from liquid starlight and soft silver sand.",
+      "source": "https://chatgpt.com/backend-anon/share/6b18dfe7-857c-83e8-a628-db001900f31e/file/file_0000000065a88211af5df4ae5cc003a4",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_0000000032b88211bd433c303d6dab32"
+      ],
+      "bytes": 2512013,
+      "sha256": "fcbd9aa58844235c4dcb5ef93e769a08ca8557dde9202152ff7b9d60540d2e97",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-09T04:59:40.317821+00:00",
+      "status": "imported",
+      "image": "images/深V/深V-13.png",
+      "addedAt": "2026-12-09T04:59:40.317851+00:00",
+      "addedOrder": 13,
+      "promptFile": "images/深V/深V-13.md"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "source": "https://chatgpt.com/share/6b18e3fb-01b8-83e8-9cea-775d087ce372",
+  "shareId": "6b18e3fb-01b8-83e8-9cea-775d087ce372",
+  "title": "Draw Swimsuit Design",
+  "category": "深V",
+  "basename": "深V",
+  "sourceJsonSHA256": "a4f42942ded2ed8caace026c2307ac9896617eff324e1844b83312b127914f06",
+  "sourceFetchedAt": "2026-12-09T05:16:22.670135+00:00",
+  "taskId": "t_d8d914dc7d7f430c9dce",
+  "selection": "all generated images; check from the end and stop at the first existing gallery3 image",
+  "sourceImageReferenceCount": 1,
+  "sourceImageCount": 1,
+  "checkedIndices": [
+    1
+  ],
+  "duplicateCheckScope": "gallery3 only",
+  "imported": 1,
+  "duplicateSkipped": 0,
+  "notSelectedCount": 0,
+  "assumedExistingPrefixCount": 0,
+  "boundary": null,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000b2ec821180f0bef23f166f2e",
+      "messageId": "b6c2c104-5321-4873-acd8-d9bdc244dbb7",
+      "promptMessageId": "edb9f6b1-589f-49f1-a12b-45a163480b1b",
+      "prompt": "@draw deep v-neck one-piece swimsuit crafted from blooming firelight and translucent rose petals.",
+      "source": "https://chatgpt.com/backend-anon/share/6b18e3fb-01b8-83e8-9cea-775d087ce372/file/file_00000000b2ec821180f0bef23f166f2e",
+      "declaredWidth": 1672,
+      "declaredHeight": 941,
+      "promptReferenceFileIds": [
+        "file_0000000089588211baaba02e6c4b7b8d"
+      ],
+      "bytes": 2415700,
+      "sha256": "f786a056f9e2a428f70bb2696b66727cf7e1c0fa1933f9b63a01f56f409e2ec6",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-09T05:16:24.910756+00:00",
+      "status": "imported",
+      "image": "images/深V/深V-17.png",
+      "addedAt": "2026-12-09T05:16:24.910789+00:00",
+      "addedOrder": 17,
+      "promptFile": "images/深V/深V-17.md"
+    }
+  ]
+}
