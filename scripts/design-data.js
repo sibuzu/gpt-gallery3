@@ -4352,6 +4352,66 @@ window.__GALLERY_IMAGES__ = [
     "description": "@draw ultra-deep v-neck one-piece swimsuit"
   },
   {
+    "category": "深V",
+    "src": "images/深V/深V-07.png",
+    "hasDescription": true,
+    "title": "深V-07",
+    "width": 1448,
+    "height": 1086,
+    "descriptionSha": "095f346d5963d92184ff887784619f438e60905e",
+    "description": "@draw ultra-deep v-neck one-piece swimsuit"
+  },
+  {
+    "category": "深V",
+    "src": "images/深V/深V-08.png",
+    "hasDescription": true,
+    "title": "深V-08",
+    "width": 1672,
+    "height": 941,
+    "descriptionSha": "9626c971bf5ecf9aad11c31a73703b7d30ceec5f",
+    "description": "@draw deep v-neck one-piece swimsuit"
+  },
+  {
+    "category": "深V",
+    "src": "images/深V/深V-09.png",
+    "hasDescription": true,
+    "title": "深V-09",
+    "width": 1672,
+    "height": 941,
+    "descriptionSha": "05b7e42c4fddb63e3776320672958b48b7083246",
+    "description": "@draw v-neck one-piece swimsuit"
+  },
+  {
+    "category": "深V",
+    "src": "images/深V/深V-10.png",
+    "hasDescription": true,
+    "title": "深V-10",
+    "width": 1672,
+    "height": 941,
+    "descriptionSha": "9626c971bf5ecf9aad11c31a73703b7d30ceec5f",
+    "description": "@draw deep v-neck one-piece swimsuit"
+  },
+  {
+    "category": "深V",
+    "src": "images/深V/深V-11.png",
+    "hasDescription": true,
+    "title": "深V-11",
+    "width": 1672,
+    "height": 941,
+    "descriptionSha": "45f471c82aa6fd64bf29a0c31915eee2d6910116",
+    "description": "@draw ultra-deep v-neck one-piece swimsuit"
+  },
+  {
+    "category": "深V",
+    "src": "images/深V/深V-12.png",
+    "hasDescription": true,
+    "title": "深V-12",
+    "width": 1672,
+    "height": 941,
+    "descriptionSha": "9626c971bf5ecf9aad11c31a73703b7d30ceec5f",
+    "description": "@draw deep v-neck one-piece swimsuit"
+  },
+  {
     "category": "風姿",
     "src": "images/風姿/風姿卓約-01.png",
     "hasDescription": false,
