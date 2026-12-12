@@ -11,6 +11,8 @@ from pathlib import Path
 
 from PIL import Image
 
+from latest_cover import update_latest
+
 
 SITE_DIR = Path(__file__).resolve().parent
 IMAGE_EXTENSIONS = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
@@ -140,6 +142,7 @@ def write_if_changed(path: Path, content: str) -> bool:
 
 def main() -> None:
     items = scan_images()
+    update_latest(SITE_DIR, items)
     data_path = SITE_DIR / "scripts" / "design-data.js"
     marker = "// Runtime gallery3 loader\n"
     _, separator, loader = data_path.read_text(encoding="utf-8").partition(marker)
