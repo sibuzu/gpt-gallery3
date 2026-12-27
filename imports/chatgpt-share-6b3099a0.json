@@ -1,0 +1,31 @@
+{
+  "source": "https://chatgpt.com/share/6b3099a0-878c-83ec-853e-17ba851ddbf2",
+  "shareId": "6b3099a0-878c-83ec-853e-17ba851ddbf2",
+  "title": "夢幻女王圖像描述",
+  "category": "Dress3",
+  "basename": "深V旗袍",
+  "sourceJsonSHA256": "bf8238f0cbcbf319a08fbe79e3b3b7e85ed43bcedb903f19cd3b48d1b65eecc7",
+  "sourceFetchedAt": "2026-12-27T04:57:51.748792+00:00",
+  "taskId": "t_f2fe61c9b97640308db9",
+  "duplicateCheckScope": "gallery3 image files, SHA-256",
+  "imported": 1,
+  "images": [
+    {
+      "index": 1,
+      "fileId": "file_00000000638c921182c12aa88aa09d18",
+      "messageId": "0c33df54-a730-4487-9ddb-16e862b8cbac",
+      "promptMessageId": "bbb21bbb-0006-46d1-a7c7-9eb707f2914d",
+      "prompt": "一位絕美的成年東亞夢幻女王，精緻五官，胸部圓潤，白皙透亮肌膚，栗棕色波浪長髮隨風飄逸，幸福甜美的微笑，微微仰頭，優雅地張開雙臂，身穿香檳深V緊身衣與低腰短褲，精細金絲刺繡，虹彩歐根紗披風，薄紗隨風飛舞，呈現珍珠般的光澤與彩虹折射。背景為歐洲中世紀皇家宮殿街道、紅底金色百合紋章旗幟、歡呼群眾、飄落的粉紅花瓣。自然暖陽、電影級逆光、淺景深、超寫實攝影、精緻肌膚紋理、夢幻奢華高級訂製服裝、8K畫質、直式構圖。",
+      "source": "https://chatgpt.com/backend-anon/share/6b3099a0-878c-83ec-853e-17ba851ddbf2/file/file_00000000638c921182c12aa88aa09d18",
+      "declaredWidth": 1024,
+      "declaredHeight": 1536,
+      "bytes": 2801065,
+      "sha256": "2c93d348a7b946c4d704f272c31f35405c9490703455cfd1e0d67a601a10bff2",
+      "mimeType": "image/png",
+      "retrievedAt": "2026-12-27T04:57:51.748792+00:00",
+      "status": "imported",
+      "image": "images/Dress3/深V旗袍-01.png",
+      "promptFile": "images/Dress3/深V旗袍-01.md"
+    }
+  ]
+}
