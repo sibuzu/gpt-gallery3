@@ -27,5 +27,17 @@
       "image": "images/Dress3/深V旗袍-01.png",
       "promptFile": "images/Dress3/深V旗袍-01.md"
     }
-  ]
+  ],
+  "relocation": {
+    "status": "consolidated_with_existing_image",
+    "movedAt": "2026-12-31T04:56:46.185473+00:00",
+    "taskId": "t_9ca5193785c349faaac6",
+    "destinationRepository": "sibuzu/gpt-gallery1",
+    "destinationCategory": "Dress3",
+    "destinationBasename": "深V服裝",
+    "destinationImage": "images/Dress3/深V服裝-25.png",
+    "destinationPromptFile": "images/Dress3/深V服裝-25.md",
+    "destinationImportRecord": "imports/chatgpt-share-6b3099a0.json",
+    "sha256": "2c93d348a7b946c4d704f272c31f35405c9490703455cfd1e0d67a601a10bff2"
+  }
 }

@@ -3177,15 +3177,6 @@ window.__GALLERY_IMAGES__ = [
     "descriptionSha": "be96ecf69f1bf9555616057016c5049ef8f29c1d"
   },
   {
-    "category": "Dress3",
-    "src": "images/Dress3/深V旗袍-01.png",
-    "hasDescription": true,
-    "title": "深V旗袍-01",
-    "width": 1024,
-    "height": 1536,
-    "descriptionSha": "b922fffe8cfdf72e6deb3737755fa2cb57aab23a"
-  },
-  {
     "category": "公仔",
     "src": "images/公仔/公仔-01.png",
     "hasDescription": true,
