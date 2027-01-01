@@ -4509,6 +4509,16 @@ window.__GALLERY_IMAGES__ = [
     "descriptionSha": "2ac4357d7c6212332868898c447ab5a73379aed8"
   },
   {
+    "category": "深V",
+    "src": "images/深V/深V-23.png",
+    "hasDescription": true,
+    "title": "深V-23",
+    "width": 1672,
+    "height": 941,
+    "descriptionSha": "503cd99a28b5dfaf6236396de4cda75a40c3ddce",
+    "description": "簡單雪紡粉藍繡花深V兩截迷你三角短褲"
+  },
+  {
     "category": "風姿",
     "src": "images/風姿/風姿卓約-01.png",
     "hasDescription": false,
